@@ -1,9 +1,8 @@
 
-
-<div align="right">
+<div align="center">
   <img
     src="https://media1.tenor.com/m/cutABbyIxFAAAAAd/detektiv-conan-ai-haibara.gif"
-    width="220"
+    width="100%"
     alt="Ai Haibara"
   />
 </div>
