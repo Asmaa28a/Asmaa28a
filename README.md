@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://media1.tenor.com/m/cutABbyIxFAAAAAd/detektiv-conan-ai-haibara.gif" width="400" alt="Ai Haibara" />
+  <img src="https://media1.tenor.com/m/cutABbyIxFAAAAAd/detektiv-conan-ai-haibara.gif" width="500" alt="Ai Haibara" />
 
-  <h1>I'm Asma </h1>
+  <h1> I'm Asma 🍁 </h1>
   <p><b>Big Data Analytics student · Software Engineering graduate · USTHB, Algeria</b></p>
 </div>
 
@@ -39,8 +39,6 @@ I like solving problems and turning complex ideas into practical software. I'm c
 <div align="center">
 
 ![Streak](https://streak-stats.demolab.com/?user=Asmaa28a&theme=dark&hide_border=false)
-
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Asmaa28a&theme=dark&hide_border=false&layout=compact)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Asmaa28a&color=blue)
 
