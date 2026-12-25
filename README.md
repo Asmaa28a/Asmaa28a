@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://media1.tenor.com/m/cutABbyIxFAAAAAd/detektiv-conan-ai-haibara.gif" width="500" alt="Ai Haibara" />
 
-  <h1> I'm Asma 🍁 </h1>
+  <h1> Hello, I'm Asma 🍁 </h1>
   <p><b>Big Data Analytics student · Software Engineering graduate · USTHB, Algeria</b></p>
 </div>
 
